@@ -1,0 +1,159 @@
+*
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fce4ec; 
+    color: #4a148c; 
+    line-height: 1.6;
+}
+
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+
+
+.main-header {
+    background-color: #f26bc7; 
+    color: white;
+    padding: 10px 0;
+    box-shadow: 0 4px 10px rgba(244, 117, 193, 0.4);
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav-list a {
+    color: #e0f7fa; 
+    text-decoration: none;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-list a:hover {
+    background-color: rgb(229, 105, 196); 
+    color: white;
+}
+
+
+.seccion-destacada {
+    background-color: white;
+    padding: 40px;
+    margin-top: 30px;
+    border-radius: 15px;
+    border-left: 6px solid #ff4081; 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.titulo-principal {
+    color: rgb(237, 144, 231); 
+    font-size: 2.8em;
+    text-align: center;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 2px #f8bbd0;
+}
+
+.info-personal h2, .metas-y-pasatiempos h3 {
+    color: #eb56ca; 
+    border-bottom: 2px solid #ff4081; 
+    padding-bottom: 8px;
+    margin-top: 35px;
+}
+
+
+.info-personal p strong {
+    color: #ff4081; 
+    font-weight: bold;
+}
+
+
+
+.perfil-img {
+    border-radius: 50%;
+    border: 7px solid #e32fbf; 
+    display: block;
+    margin: 30px auto;
+    object-fit: cover;
+    height: 250px;
+    box-shadow: 0 0 0 10px #f8bbd0; 
+}
+
+.lista-aficiones {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 25px;
+}
+
+.lista-aficiones li {
+    padding: 10px 0;
+    border-bottom: 1px dotted #ce93d8; 
+    color: #e03d81;
+}
+
+.lista-aficiones li::before {
+    content: '✨'; 
+    margin-right: 12px;
+}
+
+
+
+.seccion-galeria {
+    margin-top: 50px;
+    padding: 30px;
+    text-align: center;
+    background-color: #f8bbd0;
+    border-radius: 15px;
+}
+
+.contenedor-imagenes img {
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.4s ease-in-out, box-shadow 0.4s;
+}
+
+.contenedor-imagenes img:hover {
+    transform: scale(1.08); 
+    box-shadow: 0 8px 25px rgba(232, 72, 157, 0.838); 
+}
+
+
+
+.seccion-galeria-completa {
+    
+    background-color: white;
+    padding: 40px;
+    margin-top: 30px;
+    border-radius: 15px;
+    border: 1px solid #ce93d8; 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.introduccion-galeria {
+    color: rgb(154, 27, 141); 
+}
+
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.item-galeria {
+    background-color: #f3e5f5; 
+    border: 1px solid #e1bee7;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
